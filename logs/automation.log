@@ -1,0 +1,284 @@
+2026-02-02 14:14:06 [main] WARN  org.testng.internal.Configuration - Detected a static method [base.BaseTest.setUp()]. Static configuration methods can cause unexpected behavior.
+2026-02-02 14:14:06 [main] WARN  org.testng.internal.Configuration - Detected a static method [base.BaseTest.tearDown()]. Static configuration methods can cause unexpected behavior.
+2026-02-02 14:14:06 [main] INFO  utils.ConfigReader - Execution started..Smoke Tests
+2026-02-02 14:14:06 [main] INFO  utils.ConfigReader - Properties loaded into utils.ConfigReader
+2026-02-02 14:14:06 [main] INFO  utils.ConfigReader - Property retrieved: Admin
+2026-02-02 14:14:08 [main] INFO  driver.DriverFactory - Initialized driver: org.openqa.selenium.chrome.ChromeDriver
+2026-02-02 14:14:08 [main] INFO  base.BaseTest - Maximized the browser
+2026-02-02 14:14:08 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:14:08 [main] INFO  utils.ConfigReader - Retrieved the url: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:14:08 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:14:16 [main] INFO  utils.ConfigReader - Property retrieved: 20
+2026-02-02 14:14:16 [main] INFO  utils.ConfigReader - Test started: VerifyPageTitle
+2026-02-02 14:14:16 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:14:16 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:14:16 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:14:16 [main] INFO  utils.ExtentLogger - Page Title Matched: OrangeHRM
+2026-02-02 14:14:16 [main] INFO  utils.ConfigReader - Test passed: VerifyPageTitle
+2026-02-02 14:14:16 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:14:16 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:14:16 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:14:16 [main] INFO  base.BaseTest - Closed the browser
+2026-02-02 14:14:17 [main] INFO  driver.DriverFactory - Initialized driver: org.openqa.selenium.chrome.ChromeDriver
+2026-02-02 14:14:17 [main] INFO  base.BaseTest - Maximized the browser
+2026-02-02 14:14:17 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:14:17 [main] INFO  utils.ConfigReader - Retrieved the url: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:14:17 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:14:22 [main] INFO  utils.ConfigReader - Property retrieved: 20
+2026-02-02 14:14:22 [main] INFO  utils.ConfigReader - Test started: verifyLabelUsername
+2026-02-02 14:14:22 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:14:22 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:14:22 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:14:23 [main] INFO  utils.ExtentLogger - Username is displayed
+2026-02-02 14:14:23 [main] INFO  utils.ConfigReader - Test passed: verifyLabelUsername
+2026-02-02 14:14:23 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:14:23 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:14:23 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:14:23 [main] INFO  base.BaseTest - Closed the browser
+2026-02-02 14:14:24 [main] INFO  driver.DriverFactory - Initialized driver: org.openqa.selenium.chrome.ChromeDriver
+2026-02-02 14:14:25 [main] INFO  base.BaseTest - Maximized the browser
+2026-02-02 14:14:25 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:14:25 [main] INFO  utils.ConfigReader - Retrieved the url: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:14:25 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:14:29 [main] INFO  utils.ConfigReader - Property retrieved: 20
+2026-02-02 14:14:29 [main] INFO  utils.ConfigReader - Test started: verifyLabelPassword
+2026-02-02 14:14:29 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:14:29 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:14:29 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:14:31 [main] INFO  utils.ExtentLogger - Password is displayed
+2026-02-02 14:14:31 [main] INFO  utils.ConfigReader - Test passed: verifyLabelPassword
+2026-02-02 14:14:31 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:14:31 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:14:31 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:14:31 [main] INFO  base.BaseTest - Closed the browser
+2026-02-02 14:14:33 [main] INFO  driver.DriverFactory - Initialized driver: org.openqa.selenium.chrome.ChromeDriver
+2026-02-02 14:14:33 [main] INFO  base.BaseTest - Maximized the browser
+2026-02-02 14:14:33 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:14:33 [main] INFO  utils.ConfigReader - Retrieved the url: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:14:33 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:14:40 [main] INFO  utils.ConfigReader - Property retrieved: 20
+2026-02-02 14:14:40 [main] INFO  utils.ConfigReader - Test started: VerifyLoginWithValidCredentials
+2026-02-02 14:14:40 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:14:40 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:14:40 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:14:41 [main] INFO  utils.ExtentLogger - Entered username: Admin
+2026-02-02 14:14:41 [main] INFO  utils.ExtentLogger - Entered Password: admin123
+2026-02-02 14:14:42 [main] INFO  utils.ExtentLogger - Clicked on login button
+2026-02-02 14:14:45 [main] INFO  utils.ConfigReader - Test passed: VerifyLoginWithValidCredentials
+2026-02-02 14:14:45 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:14:45 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:14:45 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:14:45 [main] INFO  base.BaseTest - Closed the browser
+2026-02-02 14:14:46 [main] INFO  driver.DriverFactory - Initialized driver: org.openqa.selenium.chrome.ChromeDriver
+2026-02-02 14:14:46 [main] INFO  base.BaseTest - Maximized the browser
+2026-02-02 14:14:46 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:14:46 [main] INFO  utils.ConfigReader - Retrieved the url: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:14:46 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:14:51 [main] INFO  utils.ConfigReader - Property retrieved: 20
+2026-02-02 14:14:51 [main] INFO  utils.ConfigReader - Test started: VerifyUserNameField
+2026-02-02 14:14:51 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:14:51 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:14:51 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:14:52 [main] INFO  utils.ExtentLogger - Username field is Editable
+2026-02-02 14:14:52 [main] INFO  utils.ExtentLogger - Entered username: Admin
+2026-02-02 14:14:52 [main] INFO  utils.ConfigReader - Test passed: VerifyUserNameField
+2026-02-02 14:14:52 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:14:52 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:14:52 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:14:52 [main] INFO  base.BaseTest - Closed the browser
+2026-02-02 14:14:54 [main] INFO  driver.DriverFactory - Initialized driver: org.openqa.selenium.chrome.ChromeDriver
+2026-02-02 14:14:54 [main] INFO  base.BaseTest - Maximized the browser
+2026-02-02 14:14:54 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:14:54 [main] INFO  utils.ConfigReader - Retrieved the url: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:14:54 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:15:00 [main] INFO  utils.ConfigReader - Property retrieved: 20
+2026-02-02 14:15:00 [main] INFO  utils.ConfigReader - Test started: VerifyPasswordField
+2026-02-02 14:15:00 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:15:00 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:15:00 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:15:00 [main] INFO  utils.ExtentLogger - Password field is Editable
+2026-02-02 14:15:00 [main] INFO  utils.ExtentLogger - Entered username: Admin
+2026-02-02 14:15:00 [main] INFO  utils.ConfigReader - Test passed: VerifyPasswordField
+2026-02-02 14:15:00 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:15:00 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:15:00 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:15:00 [main] INFO  base.BaseTest - Closed the browser
+2026-02-02 14:15:02 [main] INFO  driver.DriverFactory - Initialized driver: org.openqa.selenium.chrome.ChromeDriver
+2026-02-02 14:15:02 [main] INFO  base.BaseTest - Maximized the browser
+2026-02-02 14:15:02 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:15:02 [main] INFO  utils.ConfigReader - Retrieved the url: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:15:02 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:15:07 [main] INFO  utils.ConfigReader - Property retrieved: 20
+2026-02-02 14:15:07 [main] INFO  utils.ConfigReader - Test started: verifyLoginWithInvalidCredentials
+2026-02-02 14:15:07 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:15:07 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:15:07 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:15:11 [main] INFO  utils.ExtentLogger - Entered username: admin
+2026-02-02 14:15:11 [main] INFO  utils.ExtentLogger - Entered Password: admin1234
+2026-02-02 14:15:12 [main] INFO  utils.ExtentLogger - Clicked on login button
+2026-02-02 14:15:15 [main] INFO  utils.ConfigReader - Test passed: verifyLoginWithInvalidCredentials
+2026-02-02 14:15:15 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:15:15 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:15:15 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:15:15 [main] INFO  base.BaseTest - Closed the browser
+2026-02-02 14:15:19 [main] INFO  driver.DriverFactory - Initialized driver: org.openqa.selenium.chrome.ChromeDriver
+2026-02-02 14:15:19 [main] INFO  base.BaseTest - Maximized the browser
+2026-02-02 14:15:19 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:15:19 [main] INFO  utils.ConfigReader - Retrieved the url: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:15:19 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:15:24 [main] INFO  utils.ConfigReader - Property retrieved: 20
+2026-02-02 14:15:24 [main] INFO  utils.ConfigReader - Test started: verifyLoginWithInvalidCredentials
+2026-02-02 14:15:24 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:15:24 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:15:24 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:15:26 [main] INFO  utils.ExtentLogger - Entered username: user
+2026-02-02 14:15:26 [main] INFO  utils.ExtentLogger - Entered Password: user123
+2026-02-02 14:15:26 [main] INFO  utils.ExtentLogger - Clicked on login button
+2026-02-02 14:15:34 [main] INFO  utils.ConfigReader - Test passed: verifyLoginWithInvalidCredentials
+2026-02-02 14:15:34 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:15:34 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:15:34 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:15:34 [main] INFO  base.BaseTest - Closed the browser
+2026-02-02 14:15:35 [main] INFO  utils.ConfigReader - Execution finished..Smoke Tests
+2026-02-02 14:18:27 [main] WARN  org.testng.internal.Configuration - Detected a static method [base.BaseTest.setUp()]. Static configuration methods can cause unexpected behavior.
+2026-02-02 14:18:27 [main] WARN  org.testng.internal.Configuration - Detected a static method [base.BaseTest.tearDown()]. Static configuration methods can cause unexpected behavior.
+2026-02-02 14:18:27 [main] INFO  utils.ConfigReader - Execution started..Smoke Tests
+2026-02-02 14:18:27 [main] INFO  utils.ConfigReader - Properties loaded into utils.ConfigReader
+2026-02-02 14:18:27 [main] INFO  utils.ConfigReader - Property retrieved: Admin
+2026-02-02 14:18:30 [main] INFO  driver.DriverFactory - Initialized driver: org.openqa.selenium.chrome.ChromeDriver
+2026-02-02 14:18:30 [main] INFO  base.BaseTest - Maximized the browser
+2026-02-02 14:18:30 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:18:30 [main] INFO  utils.ConfigReader - Retrieved the url: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:18:30 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:18:37 [main] INFO  utils.ConfigReader - Property retrieved: 20
+2026-02-02 14:18:37 [main] INFO  utils.ConfigReader - Test started: VerifyPageTitle
+2026-02-02 14:18:37 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:18:37 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:18:37 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:18:37 [main] INFO  utils.ExtentLogger - Page Title Matched: OrangeHRM
+2026-02-02 14:18:37 [main] INFO  utils.ConfigReader - Test passed: VerifyPageTitle
+2026-02-02 14:18:37 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:18:37 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:18:37 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:18:37 [main] INFO  base.BaseTest - Closed the browser
+2026-02-02 14:18:38 [main] INFO  driver.DriverFactory - Initialized driver: org.openqa.selenium.chrome.ChromeDriver
+2026-02-02 14:18:39 [main] INFO  base.BaseTest - Maximized the browser
+2026-02-02 14:18:39 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:18:39 [main] INFO  utils.ConfigReader - Retrieved the url: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:18:39 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:18:44 [main] INFO  utils.ConfigReader - Property retrieved: 20
+2026-02-02 14:18:44 [main] INFO  utils.ConfigReader - Test started: verifyLabelUsername
+2026-02-02 14:18:44 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:18:44 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:18:44 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:18:46 [main] INFO  utils.ExtentLogger - Username is displayed
+2026-02-02 14:18:46 [main] INFO  utils.ConfigReader - Test passed: verifyLabelUsername
+2026-02-02 14:18:46 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:18:46 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:18:46 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:18:46 [main] INFO  base.BaseTest - Closed the browser
+2026-02-02 14:18:48 [main] INFO  driver.DriverFactory - Initialized driver: org.openqa.selenium.chrome.ChromeDriver
+2026-02-02 14:18:48 [main] INFO  base.BaseTest - Maximized the browser
+2026-02-02 14:18:48 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:18:48 [main] INFO  utils.ConfigReader - Retrieved the url: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:18:48 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:18:54 [main] INFO  utils.ConfigReader - Property retrieved: 20
+2026-02-02 14:18:54 [main] INFO  utils.ConfigReader - Test started: verifyLabelPassword
+2026-02-02 14:18:54 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:18:54 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:18:54 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:18:56 [main] INFO  utils.ExtentLogger - Password is displayed
+2026-02-02 14:18:56 [main] INFO  utils.ConfigReader - Test passed: verifyLabelPassword
+2026-02-02 14:18:56 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:18:56 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:18:56 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:18:56 [main] INFO  base.BaseTest - Closed the browser
+2026-02-02 14:18:57 [main] INFO  driver.DriverFactory - Initialized driver: org.openqa.selenium.chrome.ChromeDriver
+2026-02-02 14:18:57 [main] INFO  base.BaseTest - Maximized the browser
+2026-02-02 14:18:57 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:18:57 [main] INFO  utils.ConfigReader - Retrieved the url: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:18:57 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:19:03 [main] INFO  utils.ConfigReader - Property retrieved: 20
+2026-02-02 14:19:03 [main] INFO  utils.ConfigReader - Test started: VerifyLoginWithValidCredentials
+2026-02-02 14:19:03 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:19:03 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:19:03 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:19:05 [main] INFO  utils.ExtentLogger - Entered username: Admin
+2026-02-02 14:19:05 [main] INFO  utils.ExtentLogger - Entered Password: admin123
+2026-02-02 14:19:05 [main] INFO  utils.ExtentLogger - Clicked on login button
+2026-02-02 14:19:12 [main] INFO  utils.ConfigReader - Test passed: VerifyLoginWithValidCredentials
+2026-02-02 14:19:12 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:19:12 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:19:12 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:19:12 [main] INFO  base.BaseTest - Closed the browser
+2026-02-02 14:19:14 [main] INFO  driver.DriverFactory - Initialized driver: org.openqa.selenium.chrome.ChromeDriver
+2026-02-02 14:19:14 [main] INFO  base.BaseTest - Maximized the browser
+2026-02-02 14:19:14 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:19:14 [main] INFO  utils.ConfigReader - Retrieved the url: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:19:14 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:19:20 [main] INFO  utils.ConfigReader - Property retrieved: 20
+2026-02-02 14:19:20 [main] INFO  utils.ConfigReader - Test started: VerifyUserNameField
+2026-02-02 14:19:20 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:19:20 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:19:20 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:19:21 [main] INFO  utils.ExtentLogger - Username field is Editable
+2026-02-02 14:19:21 [main] INFO  utils.ExtentLogger - Entered username: Admin
+2026-02-02 14:19:22 [main] INFO  utils.ConfigReader - Test passed: VerifyUserNameField
+2026-02-02 14:19:22 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:19:22 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:19:22 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:19:22 [main] INFO  base.BaseTest - Closed the browser
+2026-02-02 14:19:23 [main] INFO  driver.DriverFactory - Initialized driver: org.openqa.selenium.chrome.ChromeDriver
+2026-02-02 14:19:23 [main] INFO  base.BaseTest - Maximized the browser
+2026-02-02 14:19:23 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:19:23 [main] INFO  utils.ConfigReader - Retrieved the url: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:19:23 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:19:29 [main] INFO  utils.ConfigReader - Property retrieved: 20
+2026-02-02 14:19:29 [main] INFO  utils.ConfigReader - Test started: VerifyPasswordField
+2026-02-02 14:19:29 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:19:29 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:19:29 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:19:32 [main] INFO  utils.ExtentLogger - Password field is Editable
+2026-02-02 14:19:32 [main] INFO  utils.ExtentLogger - Entered username: Admin
+2026-02-02 14:19:33 [main] INFO  utils.ConfigReader - Test passed: VerifyPasswordField
+2026-02-02 14:19:33 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:19:33 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:19:33 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:19:33 [main] INFO  base.BaseTest - Closed the browser
+2026-02-02 14:19:34 [main] INFO  driver.DriverFactory - Initialized driver: org.openqa.selenium.chrome.ChromeDriver
+2026-02-02 14:19:34 [main] INFO  base.BaseTest - Maximized the browser
+2026-02-02 14:19:34 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:19:34 [main] INFO  utils.ConfigReader - Retrieved the url: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:19:34 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:19:41 [main] INFO  utils.ConfigReader - Property retrieved: 20
+2026-02-02 14:19:41 [main] INFO  utils.ConfigReader - Test started: verifyLoginWithInvalidCredentials
+2026-02-02 14:19:41 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:19:41 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:19:41 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:19:44 [main] INFO  utils.ExtentLogger - Entered username: admin
+2026-02-02 14:19:44 [main] INFO  utils.ExtentLogger - Entered Password: admin1234
+2026-02-02 14:19:44 [main] INFO  utils.ExtentLogger - Clicked on login button
+2026-02-02 14:19:50 [main] INFO  utils.ConfigReader - Test passed: verifyLoginWithInvalidCredentials
+2026-02-02 14:19:50 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:19:50 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:19:50 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:19:50 [main] INFO  base.BaseTest - Closed the browser
+2026-02-02 14:19:52 [main] INFO  driver.DriverFactory - Initialized driver: org.openqa.selenium.chrome.ChromeDriver
+2026-02-02 14:19:52 [main] INFO  base.BaseTest - Maximized the browser
+2026-02-02 14:19:52 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:19:52 [main] INFO  utils.ConfigReader - Retrieved the url: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:19:52 [main] INFO  utils.ConfigReader - Property retrieved: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-02 14:19:59 [main] INFO  utils.ConfigReader - Property retrieved: 20
+2026-02-02 14:19:59 [main] INFO  utils.ConfigReader - Test started: verifyLoginWithInvalidCredentials
+2026-02-02 14:19:59 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:19:59 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:19:59 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:20:01 [main] INFO  utils.ExtentLogger - Entered username: user
+2026-02-02 14:20:02 [main] INFO  utils.ExtentLogger - Entered Password: user123
+2026-02-02 14:20:02 [main] INFO  utils.ExtentLogger - Clicked on login button
+2026-02-02 14:20:06 [main] INFO  utils.ConfigReader - Test passed: verifyLoginWithInvalidCredentials
+2026-02-02 14:20:06 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:20:06 [main] INFO  utils.ConfigReader - Retrieved the browser: chrome
+2026-02-02 14:20:06 [main] INFO  utils.ConfigReader - Property retrieved: chrome
+2026-02-02 14:20:06 [main] INFO  base.BaseTest - Closed the browser
+2026-02-02 14:20:07 [main] INFO  utils.ConfigReader - Execution finished..Smoke Tests

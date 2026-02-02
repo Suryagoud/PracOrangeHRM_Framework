@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN">
+
+    <!-- Properties for reuse -->
+    <Properties>
+        <Property name="LOG_PATTERN">%d{yyyy-MM-dd HH:mm:ss} [%t] %-5level %logger{36} - %msg%n</Property>
+        <Property name="LOG_DIR">logs</Property>
+        <Property name="LOG_FILE">${LOG_DIR}/automation.log</Property>
+    </Properties>
+
+    <!-- Appenders define where logs go -->
+    <Appenders>
+
+        <!-- Console Appender -->
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout pattern="${LOG_PATTERN}" />
+        </Console>
+        
+        <!-- Thread-safe single log file -->
+        <RandomAccessFile name="FileAppender"
+                          fileName="${LOG_FILE}"
+                          immediateFlush="true"
+                          append="true">
+            <PatternLayout pattern="${LOG_PATTERN}" />
+        </RandomAccessFile>
+
+        <!-- Rolling File Appender -->
+        <!--<RollingFile name="FileAppender"
+                     fileName="${LOG_FILE}"
+                     filePattern="${LOG_DIR}/automation-%d{yyyy-MM-dd-HH-mm}.log">
+            <PatternLayout pattern="${LOG_PATTERN}" />
+            <Policies>
+                 Roll every day 
+                <TimeBasedTriggeringPolicy interval="1" modulate="true"/>
+                 Or roll when file > 10MB 
+                <SizeBasedTriggeringPolicy size="10MB"/>
+            </Policies>
+            <DefaultRolloverStrategy max="10"/>
+        </RollingFile>-->
+
+    </Appenders>
+
+    <!-- Loggers -->
+    <Loggers>
+        <!-- Root logger -->
+        <Root level="INFO">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="FileAppender"/>
+        </Root>
+
+        <!-- Example: package-specific logger -->
+        <Logger name="utils" level="DEBUG" additivity="false">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="FileAppender"/>
+        </Logger>
+    </Loggers>
+
+</Configuration>
